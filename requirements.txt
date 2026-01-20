@@ -1,0 +1,4 @@
+aiogram
+pymysql
+python-dotenv
+cryptography
